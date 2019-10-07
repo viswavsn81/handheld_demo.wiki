@@ -14,3 +14,6 @@ Performance
 ### Step1:
 This tutorial gives a quick overview on using the nano 33 IMU
 https://maker.pro/arduino/tutorial/how-to-use-the-arduino-nano-33-bles-built-in-imu
+
+This tutorial explains using a serial monitor app on a smartphone to control a remote led connected to the Arduino
+https://www.learnrobotics.org/blog/bluetooth-low-energy-ble-tutorial-for-arduino/
