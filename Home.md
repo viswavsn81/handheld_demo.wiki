@@ -1,0 +1,16 @@
+This wiki documents the progress in building the handheld demo
+
+Connectivity
+Algorithm
+Interface
+Performance
+
+1. Build a handheld device that can send IMU data over bluetooth to a host computer
+2. Build a simple swift program to connect to a bluetooth device and print hello world
+3. Work out a simple UX element and build it
+4. Write the algorithm for the handheld
+5. Connect the handheld to the iOS app
+
+### Step1:
+This tutorial gives a quick overview on using the nano 33 IMU
+https://maker.pro/arduino/tutorial/how-to-use-the-arduino-nano-33-bles-built-in-imu
