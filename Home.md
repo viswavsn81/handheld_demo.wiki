@@ -23,3 +23,7 @@ I followed the "hello world" lessons : https://www.appcoda.com/learnswift/build-
 
 Issue: 'UISceneSession' is only available in iOS 13.0 or newer
 Fix: https://sarunw.com/tips/create-new-ios12-project-in-xcode11/
+
+Issue: Keychain access issue
+Fix: https://stackoverflow.com/questions/46774005/codesign-wants-to-access-key-access-in-your-keychain-i-put-in-my-login-passwo
+
