@@ -21,7 +21,5 @@ https://www.learnrobotics.org/blog/bluetooth-low-energy-ble-tutorial-for-arduino
 # iOS app development
 I followed the "hello world" lessons : https://www.appcoda.com/learnswift/build-your-first-app.html
 
-Issue:
-/Users/viswanathan/Documents/app/HelloWorld/HelloWorld/AppDelegate.swift:23:103: 'UISceneSession' is only available in iOS 13.0 or newer
-Fix:
-https://sarunw.com/tips/create-new-ios12-project-in-xcode11/
+Issue: 'UISceneSession' is only available in iOS 13.0 or newer
+Fix: https://sarunw.com/tips/create-new-ios12-project-in-xcode11/
